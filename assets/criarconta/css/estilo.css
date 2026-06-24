@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+@import url("./rodape.css");
+@import url("./cabecalho.css");
+@import url("./lateraldireita.css");
+@import url("./lateralesquerda.css");
+@import url("./responsividade.css");
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #F7F2E5;
+  color: #1A1A18;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

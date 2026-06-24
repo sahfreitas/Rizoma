@@ -1,0 +1,160 @@
+.list-card {
+  background: #3a5e3c;
+  border-radius: 20px;
+  padding: 28px 24px;
+  color: white;
+}
+
+.list-card-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/*META ITEM */
+.meta-item {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  background: #4a6e4c;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: background .15s;
+}
+
+.meta-item:last-child { margin-bottom: 0; }
+.meta-item:hover { background: #567858; }
+
+/* Thumb / ícone colorido */
+.meta-thumb {
+  width: 88px;
+  min-height: 90px;
+  background: #C9A87C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 26px;
+}
+
+/* Corpo do item */
+.meta-body {
+  flex: 1;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.meta-nome {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+}
+
+.meta-info {
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+}
+
+.meta-info span {
+  color: #F2D98A;
+  font-weight: 600;
+}
+
+/* Barra de progresso */
+.meta-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meta-progress-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.meta-progress-bar-fill {
+  height: 100%;
+  background: #F2D98A;
+  border-radius: 99px;
+  transition: width .5s ease;
+}
+
+.meta-progress-bar-fill.completa {
+  background: #5ecf5e;
+}
+
+.meta-progress-pct {
+  font-size: 12px;
+  color: rgba(255,255,255,0.65);
+  min-width: 34px;
+  text-align: right;
+}
+
+/* Botão atualizar valor */
+.meta-btn-progresso {
+  font-size: 11px;
+  color: rgba(255,255,255,0.55);
+  background: none;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding: 3px 9px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all .15s;
+  white-space: nowrap;
+}
+
+.meta-btn-progresso:hover {
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* Ações (editar / excluir) */
+.meta-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 14px;
+  flex-shrink: 0;
+}
+
+.act-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all .15s;
+  background: transparent;
+}
+
+.act-edit { background: rgba(242,217,138,0.15); }
+.act-edit:hover { background: rgba(242,217,138,0.32); }
+
+.act-del { background: rgba(255,255,255,0.08); }
+.act-del:hover { background: rgba(220,60,60,0.25); }
+
+/*EMPTY STATE */
+.empty-state {
+  text-align: center;
+  padding: 44px 20px;
+  color: rgba(255,255,255,0.4);
+  font-size: 14px;
+}
+
+.empty-state svg { margin-bottom: 12px; opacity: .4; }

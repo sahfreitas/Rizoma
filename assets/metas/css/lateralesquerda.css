@@ -1,0 +1,122 @@
+.form-card {
+  background: #3a5e3c;
+  border-radius: 20px;
+  padding: 28px 24px;
+  color: white;
+  height: 100%;
+}
+
+.form-card-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 22px;
+}
+
+.form-card label {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.72);
+  letter-spacing: .3px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-card .form-control {
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  padding: 10px 14px;
+  transition: border .15s;
+  width: 100%;
+}
+
+.form-card .form-control::placeholder { color: rgba(255,255,255,0.38); }
+
+.form-card .form-control:focus {
+  background: rgba(255,255,255,0.2);
+  border-color: #F2D98A;
+  box-shadow: none;
+  color: white;
+  outline: none;
+}
+
+/* Botão criar meta */
+.btn-criar {
+  width: 100%;
+  background: #F2D98A;
+  color: #5C3D2E;
+  border: none;
+  border-radius: 12px;
+  padding: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background .15s;
+}
+
+.btn-criar:hover { background: #D4A843; }
+
+/* Botões secundários */
+.form-btns-secundarios {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-sec {
+  flex: 1;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all .15s;
+}
+
+.btn-alterar {
+  background: rgba(242,217,138,0.18);
+  color: #F2D98A;
+}
+
+.btn-alterar:hover { background: rgba(242,217,138,0.32); }
+
+.btn-limpar {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.7);
+}
+
+.btn-limpar:hover { background: rgba(255,255,255,0.18); color: white; }
+
+/* Mensagem de erro do form */
+.form-msg {
+  font-size: 12px;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 10px;
+  display: none;
+}
+
+.form-msg.erro {
+  background: rgba(220,60,60,0.15);
+  border: 1px solid rgba(220,60,60,0.3);
+  color: #ff9a9a;
+  display: block;
+}
+
+.form-msg.ok {
+  background: rgba(45,106,49,0.18);
+  border: 1px solid rgba(45,106,49,0.3);
+  color: #90d090;
+  display: block;
+}

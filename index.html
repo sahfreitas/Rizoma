@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizoma — Educação Financeira para Jovens</title>
+  <meta name="description" content="Aprenda a cuidar do seu dinheiro com missões diárias, módulos práticos e metas reais. Para jovens de 16 a 30 anos.">
+  <link rel="stylesheet" href="./assets/homepage/css/style.css">
+</head>
+<body> 
+  <header>
+    <nav class="nav">
+      <a href="#" class="nav-logo">
+        <div class="nav-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 21C12 21 4 14.5 4 9C4 5.13 7.58 2 12 2C16.42 2 20 5.13 20 9C20 14.5 12 21 12 21Z" fill="#2D6A31"/>
+            <path d="M12 9V19M12 9C10 8 8 8.5 7 10M12 9C14 8 16 8.5 17 10" stroke="#1E4020" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="nav-brand">rizoma</div>
+          <div class="nav-sub">educação financeira</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#precos">Preços</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-login" type="button" onclick="verificarLogin()">Entrar</button>
+        <button class="nav-cta" type="button" onclick="window.location.href='./conta.html'">Criar conta grátis →</button>
+      </div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+   
+    <div class="nav-mobile" id="navMobile" aria-hidden="true">
+      <a href="#como-funciona" class="nav-mobile-link">Como funciona</a>
+      <a href="#modulos" class="nav-mobile-link">Módulos</a>
+      <a href="#precos" class="nav-mobile-link">Preços</a>
+      <div class="nav-mobile-actions">
+        <button class="nav-login nav-mobile-login" type="button" onclick="window.location.href='./login.html'">Entrar</button>
+        <button class="nav-cta" type="button" onclick="window.location.href='./conta.html'">Criar conta grátis →</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-pill">
+          <div class="hero-pill-dot"></div>
+          <span class="hero-pill-text">Para jovens de 16 a 30 anos</span>
+        </div>
+        <h1 class="hero-title">Plante hoje,<br><em>colha amanhã.</em></h1>
+        <p class="hero-desc">Aprenda a cuidar do seu dinheiro com hábitos simples, missões diárias e metas que fazem sentido pra você.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button" onclick="window.location.href='./conta.html'">Criar conta grátis →</button>
+          <button class="btn-ghost" type="button">Ver como funciona</button>
+        </div>
+        <div class="hero-trust">
+          <div class="hero-avatars">
+            <div class="hero-av ha1">MV</div>
+            <div class="hero-av ha2">JS</div>
+            <div class="hero-av ha3">KL</div>
+            <div class="hero-av ha4">RP</div>
+          </div>
+          <span class="hero-trust-text">+12.000 jovens já estão crescendo</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mockup-card">
+          <div class="mc-header">
+            <span class="mc-label">Missão de hoje</span>
+            <span class="mc-badge">+80 XP</span>
+          </div>
+          <div class="mc-mission">
+            <div class="mc-mt">Juros compostos na prática</div>
+            <div class="mc-md">Veja como R$100 viram R$1.000 — sem magia.</div>
+            <div class="mc-mf">
+              <span class="mc-xp">5 min · Nível iniciante</span>
+              <button class="mc-btn">Começar</button>
+            </div>
+          </div>
+          <div class="mc-stats">
+            <div class="mc-stat"><div class="mc-sn">7</div><div class="mc-sl">dias seguidos</div></div>
+            <div class="mc-stat"><div class="mc-sn">620</div><div class="mc-sl">XP total</div></div>
+            <div class="mc-stat"><div class="mc-sn">4°</div><div class="mc-sl">no ranking</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="60">
+        <path d="M0,0 C240,55 480,60 720,40 C960,20 1200,55 1440,30 L1440,0 Z" fill="#1E4020"/>
+      </svg>
+    </div>
+
+    <section class="strip" aria-label="Números do Rizoma">
+      <div class="strip-item">
+        <span class="strip-num" data-count="12" data-suffix="k+">12k+</span>
+        <span class="strip-label">jovens<br>aprendendo</span>
+      </div>
+      <div class="strip-div" aria-hidden="true"></div>
+      <div class="strip-item">
+        <span class="strip-num" data-count="4.9" data-suffix="">4,9</span>
+        <span class="strip-label">avaliação<br>média</span>
+      </div>
+      <div class="strip-div" aria-hidden="true"></div>
+      <div class="strip-item">
+        <span class="strip-num" data-count="40" data-suffix="+">40+</span>
+        <span class="strip-label">módulos<br>disponíveis</span>
+      </div>
+      <div class="strip-div" aria-hidden="true"></div>
+      <div class="strip-item">
+        <span class="strip-num" data-count="87" data-suffix="%">87%</span>
+        <span class="strip-label">voltam todo<br>dia</span>
+      </div>
+    </section>
+
+    <section class="how" id="como-funciona">
+      <div class="section-tag">Como funciona</div>
+      <h2 class="section-title">Simples como<br><em>plantar uma semente</em></h2>
+      <p class="section-sub">Sem enrolação. Cada dia você aprende um pouco — e o conhecimento vai crescendo junto com seu dinheiro.</p>
+      <div class="steps">
+
+        <article class="step fade-up">
+          <div class="step-num">1</div>
+          <div class="step-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M20 21V19C20 16.79 18.21 15 16 15H8C5.79 15 4 16.79 4 19V21" stroke="#1E4020" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="12" cy="7" r="4" stroke="#1E4020" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Crie sua conta</h3>
+          <p class="step-desc">Em 2 minutos você está dentro. Sem cartão de crédito, sem burocracia — só você e seu dinheiro.</p>
+        </article>
+
+        <article class="step fade-up">
+          <div class="step-num">2</div>
+          <div class="step-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M9 11L12 14L22 4" stroke="#1E4020" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21 12V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5C3 3.9 3.9 3 5 3H16" stroke="#1E4020" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Complete missões diárias</h3>
+          <p class="step-desc">Conteúdo em doses pequenas: vídeos, quizzes e desafios práticos de 5 minutos. Você aprende fazendo.</p>
+        </article>
+
+        <article class="step fade-up">
+          <div class="step-num">3</div>
+          <div class="step-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" stroke="#1E4020" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="17 6 23 6 23 12" stroke="#1E4020" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="step-title">Aplique na vida real</h3>
+          <p class="step-desc">Metas, orçamento e conquistas que te motivam a manter os hábitos todo dia — até virar rotina.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="modules" id="modulos">
+      <div class="modules-header">
+        <div>
+          <div class="section-tag">Conteúdos</div>
+          <h2 class="section-title" style="margin-bottom:0">O que você vai<br><em>aprender aqui</em></h2>
+        </div>
+        <a href="#precos" class="modules-link">Ver todos os módulos →</a>
+      </div>
+
+      <div class="modules-grid">
+
+        <article class="module-card mc-theme-green fade-up">
+          <div class="module-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="5" width="20" height="14" rx="2" stroke="rgba(242,217,138,0.7)" stroke-width="1.4"/>
+              <path d="M2 10H22" stroke="rgba(242,217,138,0.7)" stroke-width="1.4"/>
+              <path d="M6 15H8M11 15H13" stroke="rgba(242,217,138,0.7)" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="module-tag">Fundamentos · Grátis</span>
+          <h3 class="module-title">Orçamento<br>pessoal</h3>
+          <p class="module-desc">Descubra para onde vai cada real do seu salário e crie um plano que funciona de verdade — sem planilha complicada.</p>
+          <div class="module-meta">
+            <span class="module-lessons">8 missões · 40 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="rgba(242,217,138,0.5)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="rgba(242,217,138,0.5)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="16" r="1" fill="rgba(242,217,138,0.5)"/></svg>
+            </span>
+          </div>
+          <div class="module-progress">
+            <div class="module-progress-bar"><div class="module-progress-fill" style="width:100%"></div></div>
+            <span class="module-progress-label">Disponível agora</span>
+          </div>
+        </article>
+
+        <article class="module-card mc-theme-cream fade-up">
+          <div class="module-icon module-icon--dark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22C12 22 3 17 3 10.5C3 7.46 7.03 5 12 5C16.97 5 21 7.46 21 10.5C21 17 12 22 12 22Z" stroke="var(--vf)" stroke-width="1.4"/>
+              <path d="M12 9V13M12 15V15.5" stroke="var(--vf)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="module-tag">Poupança</span>
+          <h3 class="module-title">Reserva de<br>emergência</h3>
+          <p class="module-desc">Quanto guardar? Onde deixar? Aprenda a construir sua rede de segurança financeira do zero.</p>
+          <div class="module-meta">
+            <span class="module-lessons">6 missões · 30 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="var(--bg)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="16" r="1" fill="var(--bg)"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="module-card mc-theme-amber fade-up">
+          <div class="module-icon module-icon--dark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <polyline points="3 17 9 11 13 15 21 7" stroke="var(--mr)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="16 7 21 7 21 12" stroke="var(--mr)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="module-tag">Investimentos</span>
+          <h3 class="module-title">O poder dos<br>juros compostos</h3>
+          <p class="module-desc">Como R$100 por mês podem virar muito mais. Simulações reais pra você visualizar o futuro.</p>
+          <div class="module-meta">
+            <span class="module-lessons">5 missões · 25 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="var(--mr)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="var(--mr)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="16" r="1" fill="var(--mr)"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="module-card mc-theme-dark fade-up">
+          <div class="module-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="5" width="20" height="14" rx="2" stroke="rgba(242,217,138,0.6)" stroke-width="1.4"/>
+              <path d="M2 10H22" stroke="rgba(242,217,138,0.6)" stroke-width="1.4"/>
+              <path d="M6 14H10" stroke="rgba(242,217,138,0.6)" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="module-tag">Dívidas · Raiz</span>
+          <h3 class="module-title">Cartão de crédito<br>sem medo</h3>
+          <p class="module-desc">Entenda o rotativo, escape das armadilhas e use o cartão como ferramenta — não como vilão.</p>
+          <div class="module-meta">
+            <span class="module-lessons">7 missões · 35 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="rgba(242,217,138,0.35)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="rgba(242,217,138,0.35)" stroke-width="1.5" stroke-linecap="round"/><path d="M15 11V8C15 6.34 13.66 5 12 5" stroke="rgba(242,217,138,0.35)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="module-card mc-theme-light fade-up">
+          <div class="module-icon module-icon--dark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z" stroke="var(--vf)" stroke-width="1.4"/>
+              <path d="M12 9V5M12 9C10.5 8.3 9 9 8.5 10.5M12 9C13.5 8.3 15 9 15.5 10.5" stroke="var(--vf)" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="module-tag">Investimentos · Raiz</span>
+          <h3 class="module-title">Primeiros<br>investimentos</h3>
+          <p class="module-desc">Tesouro Direto, CDB, Renda Variável. O que faz sentido pra quem está começando com pouco dinheiro e muito tempo.</p>
+          <div class="module-meta">
+            <span class="module-lessons">10 missões · 50 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="var(--bg)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/><path d="M15 11V8C15 6.34 13.66 5 12 5" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <article class="module-card mc-theme-brown fade-up">
+          <div class="module-icon module-icon--dark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C7.03 2 3 6.03 3 11C3 13.86 4.35 16.41 6.47 18.07L6 22L10 20C10.63 20.16 11.3 20.25 12 20.25C16.97 20.25 21 16.22 21 11.25C21 6.28 16.97 2.25 12 2.25" stroke="var(--mr)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="9" cy="11" r="1" fill="var(--mr)"/>
+              <circle cx="12" cy="11" r="1" fill="var(--mr)"/>
+              <circle cx="15" cy="11" r="1" fill="var(--mr)"/>
+            </svg>
+          </div>
+          <span class="module-tag">Comportamento · Raiz</span>
+          <h3 class="module-title">Mentalidade<br>financeira</h3>
+          <p class="module-desc">Por que a gente gasta mais do que precisa? Gatilhos emocionais e como reprogramar seus hábitos com o dinheiro.</p>
+          <div class="module-meta">
+            <span class="module-lessons">6 missões · 30 min</span>
+            <span class="module-lock">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="var(--bg)" stroke-width="1.5"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/><path d="M15 11V8C15 6.34 13.66 5 12 5" stroke="var(--bg)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="features-left">
+        <div class="section-tag">Por que o Rizoma</div>
+        <h2 class="section-title">Informal na forma,<br><em>sólido no conteúdo.</em></h2>
+        <p class="section-sub">Educação financeira de verdade, sem juridiquês e sem papo de coach. Você tem capacidade — a gente mostra o caminho.</p>
+        <div class="feat-list">
+
+          <div class="feat-item fade-up">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="#F2D98A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="feat-title">Missões diárias gamificadas</div>
+              <div class="feat-desc">XP, streaks e ranking entre amigos. Aprender vira um hábito gostoso — você vai querer voltar todo dia.</div>
+            </div>
+          </div>
+
+          <div class="feat-item fade-up">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="#F2D98A" stroke-width="1.4"/>
+                <path d="M12 8V12L14.5 14.5" stroke="#F2D98A" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="feat-title">Controle de gastos integrado</div>
+              <div class="feat-desc">Veja para onde seu dinheiro vai e crie metas realistas — tudo no mesmo lugar, sem precisar de outro app.</div>
+            </div>
+          </div>
+
+          <div class="feat-item fade-up">
+            <div class="feat-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <polyline points="3 17 9 11 13 15 21 7" stroke="#F2D98A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="16 7 21 7 21 12" stroke="#F2D98A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="feat-title">Conteúdo progressivo e prático</div>
+              <div class="feat-desc">Do básico ao avançado, no seu ritmo. Nada de jogar você no fundo do poço com teoria pesada logo de cara.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="features-right" aria-hidden="true">
+        <div class="feat-cards-grid">
+          <div class="feat-card fc-green">
+            <div class="fc-label">Patrimônio acumulado</div>
+            <div class="fc-num">R$ 4.200</div>
+            <div class="fc-sub">+18% este mês</div>
+            <div class="fc-bar-track"><div class="fc-bar-fill bar-am"></div></div>
+          </div>
+          <div class="feat-card fc-amber">
+            <div class="fc-label">Streak atual</div>
+            <div class="fc-num">21 dias</div>
+            <div class="fc-sub">Recorde pessoal</div>
+            <div class="fc-bar-track"><div class="fc-bar-fill bar-gr"></div></div>
+          </div>
+          <div class="feat-card fc-light">
+            <div class="fc-label">Ranking amigos</div>
+            <div class="fc-num">2°</div>
+            <div class="fc-sub">de 14 participantes</div>
+          </div>
+          <div class="feat-card fc-dark">
+            <div class="fc-label">Meta da reserva</div>
+            <div class="fc-num">62%</div>
+            <div class="fc-sub">R$ 3.100 / R$ 5.000</div>
+            <div class="fc-bar-track"><div class="fc-bar-fill" style="background:var(--bg);width:62%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testi">
+      <div class="section-tag">O que dizem por aí</div>
+      <h2 class="section-title" style="max-width:520px">Pessoas reais,<br><em>resultados reais.</em></h2>
+      <div class="testi-grid">
+
+        <article class="testi-card fade-up">
+          <div class="testi-stars" aria-label="5 estrelas">
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+          </div>
+          <blockquote class="testi-quote">"Em 3 meses eu consegui juntar minha primeira reserva de emergência. Nunca pensei que seria tão direto assim."</blockquote>
+          <div class="testi-author">
+            <div class="testi-av tav1">MV</div>
+            <div><div class="testi-name">Marina V., 23</div><div class="testi-role">Designer, São Paulo</div></div>
+          </div>
+        </article>
+
+        <article class="testi-card fade-up">
+          <div class="testi-stars" aria-label="5 estrelas">
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+          </div>
+          <blockquote class="testi-quote">"O formato de missões diárias é perfeito. Não é aquele curso chato de 20 horas que você nunca termina."</blockquote>
+          <div class="testi-author">
+            <div class="testi-av tav2">JS</div>
+            <div><div class="testi-name">João S., 19</div><div class="testi-role">Estudante, Belo Horizonte</div></div>
+          </div>
+        </article>
+
+        <article class="testi-card fade-up">
+          <div class="testi-stars" aria-label="5 estrelas">
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+            <svg class="star" viewBox="0 0 14 14"><polygon points="7,1 8.8,5.5 13.5,5.5 9.8,8.5 11.2,13 7,10.2 2.8,13 4.2,8.5 0.5,5.5 5.2,5.5" fill="#D4A843"/></svg>
+          </div>
+          <blockquote class="testi-quote">"Comecei a investir pela primeira vez com 17 anos. Minha mãe perguntou onde eu aprendi tanta coisa."</blockquote>
+          <div class="testi-author">
+            <div class="testi-av tav3">KL</div>
+            <div><div class="testi-name">Kauê L., 17</div><div class="testi-role">Ensino médio, Curitiba</div></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="pricing" id="precos">
+      <div style="text-align:center">
+        <div class="section-tag" style="text-align:center">Preços</div>
+        <h2 class="section-title" style="margin:0 auto;text-align:center;max-width:400px">Comece de graça,<br><em>cresça sem limites.</em></h2>
+      </div>
+      <div class="pricing-grid">
+        <div class="plan plan-free">
+          <div class="plan-tag">Gratuito</div>
+          <div class="plan-name">Semente</div>
+          <div class="plan-price">R$ 0</div>
+          <div class="plan-period">para sempre</div>
+          <ul class="plan-items">
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#2D6A31" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>3 missões por dia</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#2D6A31" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Módulos de Orçamento e Reserva</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#2D6A31" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Ranking entre amigos</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#2D6A31" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Controle de metas básico</li>
+          </ul>
+          <button class="plan-btn" type="button" onclick="window.location.href='./conta.html'">Criar conta grátis</button>
+        </div>
+        <div class="plan plan-pro">
+          <div class="plan-tag">Mais popular</div>
+          <div class="plan-name">Raiz</div>
+          <div class="plan-price">R$ 19</div>
+          <div class="plan-period">por mês · cancele quando quiser</div>
+          <ul class="plan-items">
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Missões ilimitadas</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>40+ módulos (Investimentos, Dívidas, Mentalidade)</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Controle de gastos completo</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Certificados de conclusão</li>
+            <li class="plan-item"><span class="pi-check"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5L4 7L8 3" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Suporte prioritário</li>
+          </ul>
+          <button class="plan-btn">Começar com 7 dias grátis</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2 class="cta-title">O futuro é construído<br>com <em>escolhas de hoje.</em></h2>
+      <p class="cta-sub">Comece a plantar agora. Em 7 dias você já vai enxergar seu dinheiro de outro jeito.</p>
+      <button class="cta-btn" type="button" onclick="window.location.href='./conta.html'">Criar conta grátis →</button>
+      <p class="cta-note">Sem cartão de crédito · Cancele quando quiser</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 21C12 21 4 14.5 4 9C4 5.13 7.58 2 12 2C16.42 2 20 5.13 20 9C20 14.5 12 21 12 21Z" fill="#2D6A31"/>
+            <path d="M12 9V19M12 9C10 8 8 8.5 7 10M12 9C14 8 16 8.5 17 10" stroke="#1E4020" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="footer-brand-name">rizoma</span>
+      </div>
+      <p class="footer-tagline">Educação financeira para a geração que vai mudar o jogo.</p>
+    </div>
+    <nav aria-label="Produto">
+      <div class="footer-col-title">Produto</div>
+      <ul class="footer-links">
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#modulos">Módulos</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Empresa">
+      <div class="footer-col-title">Empresa</div>
+      <ul class="footer-links">
+        <li><a href="#">Sobre nós</a></li>
+        <li><a href="#">Manifesto</a></li>
+        <li><a href="#">Imprensa</a></li>
+        <li><a href="#">Carreiras</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-links">
+        <li><a href="#">Termos de uso</a></li>
+        <li><a href="#">Privacidade</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Rizoma · Todos os direitos reservados</span>
+    <span class="footer-copy">Feito com raízes no Brasil</span>
+  </div>
+
+  <script src="./assets/homepage/js/script.js"></script>
+  <script src="./assets/js/auth.js"></script>
+  <script>
+    // Verifica se usuário está logado
+    function verificarLogin() {
+      if (Auth.estaLogado()) {
+        window.location.href = './homeusu.html';
+      } else {
+        window.location.href = './login.html';
+      }
+    }
+
+    // Se já está logado, redireciona para home
+    document.addEventListener('DOMContentLoaded', () => {
+      if (Auth.estaLogado()) {
+        // Muda texto do botão para "Ir para Home"
+        const btnLogin = document.querySelector('.nav-login');
+        if (btnLogin) {
+          btnLogin.textContent = 'Ir para Home';
+        }
+        
+        // No mobile também
+        const btnLoginMobile = document.querySelector('.nav-mobile-login');
+        if (btnLoginMobile) {
+          btnLoginMobile.textContent = 'Ir para Home';
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>

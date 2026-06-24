@@ -1,0 +1,142 @@
+
+.list-card {
+  background: #3a5e3c;
+  border-radius: 20px;
+  padding: 28px 24px;
+  color: white;
+}
+
+.list-card-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.btn-filtro {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.6);
+  border: none;
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: all .15s;
+}
+
+.btn-filtro:hover { background: rgba(255,255,255,0.18); color: white; }
+.btn-filtro.active { background: #F2D98A; color: #5C3D2E; }
+
+
+.notif-item {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  background: #4a6e4c;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: background .15s;
+}
+
+.notif-item:last-child { margin-bottom: 0; }
+.notif-item:hover { background: #567858; }
+.notif-item.lida { opacity: 0.65; }
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.notif-item { animation: slideIn .25s ease; }
+
+.notif-thumb {
+  width: 88px;
+  min-height: 90px;
+  background: #C9A87C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 28px;
+}
+
+.notif-body {
+  flex: 1;
+  padding: 14px 16px;
+}
+
+.notif-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.notif-msg {
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.notif-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+}
+
+.badge-status {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-weight: 700;
+}
+
+.badge-nao_lida {
+  background: rgba(242,217,138,0.2);
+  color: #F2D98A;
+  border: 1px solid rgba(242,217,138,0.35);
+}
+
+.badge-lida {
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.5);
+}
+
+.notif-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 14px;
+  flex-shrink: 0;
+}
+
+.act-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: all .15s;
+  background: transparent;
+}
+
+.act-read  { background: rgba(242,217,138,0.15); }
+.act-read:hover  { background: rgba(242,217,138,0.32); }
+.act-edit  { background: rgba(242,217,138,0.15); }
+.act-edit:hover  { background: rgba(242,217,138,0.32); }
+.act-del   { background: rgba(255,255,255,0.08); }
+.act-del:hover   { background: rgba(220,60,60,0.25); }

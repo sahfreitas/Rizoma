@@ -1,0 +1,35 @@
+@media (max-width: 900px) {
+    .hero-split {
+        flex-direction: column;
+    }
+
+    .hero-left {
+        width: 100%;
+        padding: 40px 5%;
+        min-height: auto;
+    }
+
+    .hero-right {
+        padding: 40px 5%;
+    }
+
+    .hero-left-title {
+        font-size: 24px;
+    }
+
+    .login-title {
+        font-size: 26px;
+    }
+}
+
+.hero-left-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

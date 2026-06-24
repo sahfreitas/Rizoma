@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+.navbar {
+  background: #1E4020 !important;
+  height: 64px;
+  padding: 0 5%;
+  position: relative;
+}
+
+.navbar-toggler:focus { 
+
+  box-shadow: none; outline: none; }
+
+.toggler-icon { 
+  filter: invert(1); 
+}
+
+.nav-icon {
+  width: 36px;
+  height: 36px;
+  background: #F2D98A;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 20px;
+  color: white;
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: 10px;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: .8px;
+  text-transform: uppercase;
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255,255,255,0.55) !important;
+  font-size: 14px;
+  transition: color .15s;
+  padding: 0 4px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active { 
+  color: white !important; 
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+  border-bottom: 2px solid #F2D98A;
+  padding-bottom: 2px;
+}
+
+.nav-avatar {
+  width: 36px;
+  height: 36px;
+  background: #F2D98A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5C3D2E;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  flex-shrink: 0;
+}

@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+    .page-header {
+        padding: 24px 5% 0;
+    }
+
+    .categoria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .total-valor {
+        font-size: 22px;
+    }
+
+    .receita-valor {
+        font-size: 15px;
+    }
+}
+
+.navbar-collapse {
+    background: #1E4020;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 12px;
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.navbar-nav .nav-link {
+    padding: 8px 0;
+}

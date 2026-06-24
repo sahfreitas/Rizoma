@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizoma — Notificações</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/notificacoes/css/estilo.css">
+</head>
+
+<body>
+
+  <header>
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid px-0">
+
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <div class="nav-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 21C12 21 4 14.5 4 9C4 5.13 7.58 2 12 2C16.42 2 20 5.13 20 9C20 14.5 12 21 12 21Z" fill="#2D6A31"/>
+              <path d="M12 9V19M12 9C10 8 8 8.5 7 10M12 9C14 8 16 8.5 17 10" stroke="#1E4020" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-name">rizoma</div>
+            <div class="brand-sub">EDUCAÇÃO FINANCEIRA</div>
+          </div>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-controls="navMenu" aria-expanded="false">
+          <span class="navbar-toggler-icon toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item"><a class="nav-link" href="./homeusu.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="./modulos.html">Módulos</a></li>
+            <li class="nav-item"><a class="nav-link" href="./simulacoes.html">Simulações</a></li>
+            <li class="nav-item"><a class="nav-link active" href="./notificacoes.html">Notificações</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-avatar ms-3" title="Ir para perfil" style="cursor:pointer" onclick="window.location.href='./perfil.html'">MV</div>
+
+      </div>
+    </nav>
+
+    <div class="page-header">
+      <div class="page-header-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M13.73 21a2 2 0 01-3.46 0" stroke="#F2D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div>
+        <div class="page-header-title">Notificações</div>
+        <div class="page-header-sub">Minhas notificações</div>
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+
+    <div class="section-wrapper">
+      <div class="row g-4">
+        <section class="col-12 col-lg-4" aria-label="Nova notificação">
+          <div class="form-card">
+            <div class="form-card-title">Nova Notificação</div>
+
+            <div class="mb-3">
+              <label for="inputTitulo">Título</label>
+              <input type="text" id="inputTitulo" class="form-control" placeholder="Ex: Meta atingida!">
+            </div>
+
+            <div class="mb-3">
+              <label for="inputMensagem">Mensagem</label>
+              <textarea id="inputMensagem" class="form-control" rows="3" placeholder="Digite a mensagem..."></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label for="inputData">Data</label>
+              <input type="date" id="inputData" class="form-control">
+            </div>
+
+            <div class="mb-3">
+              <label for="inputStatus">Status</label>
+              <select id="inputStatus" class="form-control">
+                <option value="">Selecione...</option>
+                <option value="nao_lida">Não lida</option>
+                <option value="lida">Lida</option>
+              </select>
+            </div>
+
+            <button class="btn-criar" id="btnEnviar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M22 2L11 13" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 2L15 22l-4-9-9-4 20-7z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Enviar Notificação
+            </button>
+
+            <div class="form-btns-secundarios">
+              <button class="btn-sec btn-limpar" id="btnLimpar">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Limpar Form
+              </button>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="col-12 col-lg-8" aria-label="Lista de notificações">
+          <div class="list-card">
+
+            <div class="d-flex align-items-center justify-content-between pb-3 mb-3" style="border-bottom: 1px solid rgba(255,255,255,0.1)">
+              <div class="list-card-title mb-0" style="border:none; padding:0">Listar Notificações</div>
+              <div class="d-flex gap-2">
+                <button class="btn-filtro active" data-filtro="todas">Todas</button>
+                <button class="btn-filtro" data-filtro="nao_lida">Não lidas</button>
+                <button class="btn-filtro" data-filtro="lida">Lidas</button>
+              </div>
+            </div>
+
+            <div id="listaNotificacoes">
+              <div class="empty-state" id="emptyState">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+                  <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13.73 21a2 2 0 01-3.46 0" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <p>Nenhuma notificação cadastrada ainda.</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <section aria-label="Modal de edição">
+          <div class="modal fade" id="modalEditar" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+
+                <div class="modal-header">
+                  <h5 class="modal-title">Editar Notificação</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                  <input type="hidden" id="editId">
+
+                  <div class="mb-3">
+                    <label class="modal-label">Título</label>
+                    <input type="text" id="editTitulo" class="form-control" placeholder="Ex: Meta atingida!">
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="modal-label">Mensagem</label>
+                    <textarea id="editMensagem" class="form-control" rows="3" placeholder="Digite a mensagem..."></textarea>
+                  </div>
+
+                  <div class="row g-3 mb-3">
+                    <div class="col-6">
+                      <label class="modal-label">Data</label>
+                      <input type="date" id="editData" class="form-control">
+                    </div>
+                    <div class="col-6">
+                      <label class="modal-label">Status</label>
+                      <select id="editStatus" class="form-control">
+                        <option value="nao_lida">Não lida</option>
+                        <option value="lida">Lida</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="modal-footer">
+                  <button class="btn-cancelar" data-bs-dismiss="modal">Cancelar</button>
+                  <button class="btn-salvar" id="btnSalvarEdicao">Salvar</button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="row g-4 pb-4">
+
+        <div class="col-12 col-md-4">
+          <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+            <div class="nav-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21C12 21 4 14.5 4 9C4 5.13 7.58 2 12 2C16.42 2 20 5.13 20 9C20 14.5 12 21 12 21Z" fill="#2D6A31"/>
+                <path d="M12 9V19M12 9C10 8 8 8.5 7 10M12 9C14 8 16 8.5 17 10" stroke="#1E4020" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="brand-name">rizoma</div>
+              <div class="brand-sub">EDUCAÇÃO FINANCEIRA</div>
+            </div>
+          </div>
+          <p>Educação financeira para a geração que vai mudar o jogo.</p>
+        </div>
+
+        <div class="col-6 col-md-2 offset-md-2 footer-col">
+          <div class="footer-col-title">PRODUTO</div>
+          <a href="#">Como funciona</a>
+          <a href="#">Módulos</a>
+          <a href="#">Preços</a>
+          <a href="#">Blog</a>
+        </div>
+
+        <div class="col-6 col-md-2 footer-col">
+          <div class="footer-col-title">EMPRESA</div>
+          <a href="#">Sobre nós</a>
+          <a href="#">Manifesto</a>
+          <a href="#">Imprensa</a>
+          <a href="#">Carreiras</a>
+        </div>
+
+        <div class="col-6 col-md-2 footer-col">
+          <div class="footer-col-title">LEGAL</div>
+          <a href="#">Termos de uso</a>
+          <a href="#">Privacidade</a>
+          <a href="#">Cookies</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Rizoma · Todos os direitos reservados
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/auth.js"></script>
+  <script>Auth.protegerPagina();</script>
+  <script>
+    const usuarioNotificacoes = Auth.obterUsuarioLogado();
+    const avatarNotificacoes = document.querySelector('.nav-avatar');
+    if (usuarioNotificacoes && avatarNotificacoes) {
+      const nomeCompleto = `${usuarioNotificacoes.nome} ${usuarioNotificacoes.sobrenome || ''}`.trim();
+      const iniciais = nomeCompleto
+        .split(' ')
+        .slice(0, 2)
+        .map(part => part[0]?.toUpperCase() || '')
+        .join('') || 'MV';
+      avatarNotificacoes.textContent = iniciais;
+      avatarNotificacoes.style.cursor = 'pointer';
+      avatarNotificacoes.title = 'Ir para perfil';
+      avatarNotificacoes.onclick = () => window.location.href = './perfil.html';
+    }
+  </script>
+  <script src="./notificacoes/assets/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+@import url("./rodape.css");
+@import url("./cabecalho.css");
+@import url("./lateraldireita.css");
+@import url("./lateralesquerda.css");
+@import url("./responsividade.css");
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #F7F2E5;
+  color: #1A1A18;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; }
+
+
+.page-header {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 36px 5% 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.page-header-icon {
+  width: 56px;
+  height: 56px;
+  background: #1E4020;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.page-header-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 30px;
+  color: #1E4020;
+  line-height: 1.1;
+}
+
+.page-header-sub {
+  font-size: 13px;
+  color: #C9A87C;
+  margin-top: 2px;
+}
+
+
+.section-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 5% 56px;
+}
+
+
+.empty-state {
+  text-align: center;
+  padding: 44px 20px;
+  color: rgba(255,255,255,0.4);
+  font-size: 14px;
+}
+
+.empty-state svg { margin-bottom: 12px; opacity: .4; }
+
+
+.modal-content {
+  background: #3a5e3c;
+  border: none;
+  border-radius: 20px;
+  color: white;
+}
+
+.modal-header {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding: 20px 24px;
+}
+
+.modal-title { font-size: 16px; font-weight: 600; color: white; }
+.modal-header .btn-close { filter: invert(1); opacity: .6; }
+
+.modal-body { padding: 24px; }
+
+.modal-footer {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 16px 24px;
+  gap: 10px;
+}
+
+.modal-body label {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.72);
+  letter-spacing: .3px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.modal-body .form-control {
+  background: rgba(255,255,255,0.14);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  padding: 10px 14px;
+  transition: border .15s;
+  width: 100%;
+}
+
+.modal-body .form-control::placeholder { color: rgba(255,255,255,0.38); }
+
+.modal-body .form-control:focus {
+  background: rgba(255,255,255,0.2);
+  border-color: #F2D98A;
+  box-shadow: none;
+  color: white;
+  outline: none;
+}
+
+.btn-salvar {
+  background: #1E4020;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.btn-salvar:hover { background: #152e17; color: white; }
+
+.btn-cancelar {
+  background: rgba(255,255,255,0.1);
+  color: rgba(255,255,255,0.75);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.btn-cancelar:hover { background: rgba(255,255,255,0.18); color: white; }
+
+
+.toast-rizoma {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  background: #1E4020;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+  border-left: 4px solid #F2D98A;
+  transform: translateY(80px);
+  opacity: 0;
+  transition: all .3s cubic-bezier(.34,1.56,.64,1);
+  z-index: 9999;
+}
+
+.toast-rizoma.show { transform: translateY(0); opacity: 1; }

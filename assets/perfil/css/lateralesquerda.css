@@ -1,0 +1,66 @@
+.config-card {
+  background: #1E4020;
+  border-radius: 20px;
+  padding: 28px 24px;
+  height: fit-content;
+}
+
+.config-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.config-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.config-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background .15s;
+  text-decoration: none;
+}
+
+.config-item:hover { 
+    background: rgba(255,255,255,0.07); 
+}
+.config-item.active { 
+    background: rgba(255,255,255,0.1); 
+}
+
+.config-item-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: rgba(242,217,138,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.config-item-label {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  font-weight: 500;
+}
+
+.config-item.danger .config-item-icon { 
+    background: rgba(220,60,60,0.15); 
+}
+.config-item.danger .config-item-label { 
+    color: rgba(255,100,100,0.8); 
+}
+.config-item.danger:hover { 
+    background: rgba(220,60,60,0.08); 
+}

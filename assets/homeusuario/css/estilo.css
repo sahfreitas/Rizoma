@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+@import url("./rodape.css");
+@import url("./cabecalho.css");
+@import url("./lateraldireita.css");
+@import url("./lateralesquerda.css");
+@import url("./responsividade.css");
+
+/* ===================== BASE ===================== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #F7F2E5;
+  color: #1A1A18;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; }
+
+/* ===================== PAGE HEADER ===================== */
+.page-header {
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 36px 5% 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.page-header-icon {
+  width: 56px;
+  height: 56px;
+  background: #1E4020;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.page-header-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 30px;
+  color: #1E4020;
+  line-height: 1.1;
+}
+
+.page-header-sub {
+  font-size: 13px;
+  color: #C9A87C;
+  margin-top: 2px;
+}
+
+/* ===================== SECTION WRAPPER ===================== */
+.section-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 5% 56px;
+}
+

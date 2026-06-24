@@ -1,0 +1,12 @@
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #F7F2E5;
+  color: #1A1A18;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { 
+  flex: 1; 
+}

@@ -1,0 +1,163 @@
+
+/* ===================== HERO CARD ===================== */
+.hero-card {
+  background: #3a5e3c;
+  border-radius: 20px;
+  padding: 36px 32px;
+  color: white;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::before {
+  content: '';
+  position: absolute;
+  width: 260px; height: 260px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 50%;
+  top: -80px; right: -60px;
+}
+
+.hero-card::after {
+  content: '';
+  position: absolute;
+  width: 160px; height: 160px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 50%;
+  bottom: -50px; left: -40px;
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #F2D98A;
+  opacity: .8;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: white;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: #F2D98A;
+}
+
+.hero-desc {
+  font-size: 14px;
+  color: rgba(255,255,255,0.62);
+  line-height: 1.7;
+  max-width: 400px;
+  margin-bottom: 28px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-comecar {
+  padding: 11px 28px;
+  background: #F2D98A;
+  color: #5C3D2E;
+  border: none;
+  border-radius: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.btn-comecar:hover { background: #D4A843; }
+
+.btn-outline-hero {
+  padding: 11px 28px;
+  background: transparent;
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.28);
+  border-radius: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .15s;
+}
+
+.btn-outline-hero:hover { border-color: rgba(255,255,255,0.6); background: rgba(255,255,255,0.07); }
+
+/* ===================== XP CARD ===================== */
+.xp-card {
+  background: #2e5033;
+  border-radius: 20px;
+  padding: 28px 24px;
+  color: white;
+  height: 100%;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.xp-level-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(242,217,138,0.15);
+  border: 1px solid rgba(242,217,138,0.3);
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #F2D98A;
+  margin-bottom: 20px;
+}
+
+.xp-label-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 8px;
+}
+
+.xp-bar-bg {
+  height: 8px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.xp-bar-fill {
+  height: 100%;
+  width: 55%;
+  background: linear-gradient(90deg, #1E4020 0%, #F2D98A 100%);
+  border-radius: 99px;
+}
+
+.xp-stat {
+  background: rgba(255,255,255,0.07);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.xp-stat-val {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 2px;
+}
+
+.xp-stat-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.45);
+}

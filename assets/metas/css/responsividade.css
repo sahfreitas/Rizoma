@@ -1,0 +1,11 @@
+@media (max-width: 768px) {
+  .page-header { padding: 24px 5% 0; }
+
+  .meta-thumb {
+    width: 68px;
+    min-height: 80px;
+    font-size: 22px;
+  }
+
+  .meta-nome { font-size: 14px; }
+}

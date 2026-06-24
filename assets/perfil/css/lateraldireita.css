@@ -1,0 +1,48 @@
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.feat-card {
+  background: #7a7a4a;
+  border-radius: 18px;
+  padding: 20px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform .15s, background .15s;
+  cursor: pointer;
+}
+
+.feat-card:hover {
+  transform: translateY(-3px);
+  background: #8a8a5a;
+}
+
+.feat-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #F2D98A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.feat-card-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 14px;
+  color: white;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.feat-card-desc {
+  font-size: 11px;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.5;
+}

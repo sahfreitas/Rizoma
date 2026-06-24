@@ -1,0 +1,20 @@
+@media (max-width: 900px) {
+  .hero-split { flex-direction: column; }
+
+  .hero-left {
+    width: 100%;
+    padding: 40px 5%;
+    min-height: auto;
+  }
+
+  .hero-left-title { font-size: 28px; }
+
+  .hero-right {
+    padding: 40px 5%;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-left-title    { font-size: 24px; }
+  .register-title     { font-size: 26px; }
+}

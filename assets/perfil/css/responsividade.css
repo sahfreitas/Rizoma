@@ -1,0 +1,34 @@
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    left: 0;
+    background: #1E4020;
+    padding: 12px 5% 20px;
+    z-index: 1000;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  }
+
+  .navbar-nav { gap: 4px !important; }
+
+  .navbar-nav .nav-link {
+    padding: 10px 4px !important;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .navbar-nav .nav-item:last-child .nav-link { border-bottom: none; }
+}
+
+@media (max-width: 900px) {
+  .profile-hero-inner { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .btn-editar { align-self: auto; }
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .profile-avatar { width: 90px; height: 90px; font-size: 30px; }
+  .profile-name   { font-size: 24px; }
+  .cards-grid     { grid-template-columns: repeat(2, 1fr); }
+}
